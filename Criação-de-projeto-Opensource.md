@@ -1,0 +1,1 @@
+[Checklist](http://afonsopacifer.github.io/open-source-checklist/pt-br.html)
